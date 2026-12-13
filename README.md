@@ -13,4 +13,4 @@ Benchmarking AI video generation on one 24 GB GPU. 数字在前，形容词在�
 
 结论先看这两个：单卡跑视频的 [实测数据](https://github.com/yanbangqing-beep/h3-3090-bench#at-a-glance) · 用 Astra 做东西的 [项目与简报](https://github.com/yanbangqing-beep/astra-lab)
 
-<sub>在做的事会写进 [visibility-log](https://github.com/yanbangqing-beep)</sub>
+<sub>数字都有落点：h3 的每行链到 <code>results.jsonl</code> 的具体行，astra 的每条链到来源；发现错的欢迎在 issue 里指。</sub>
