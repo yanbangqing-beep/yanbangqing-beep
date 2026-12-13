@@ -2,6 +2,8 @@
 
 Benchmarking AI video generation on one 24 GB GPU. 数字在前，形容词在后。
 
+2026-12-13：h3-3090-bench 发了 [v1.0.0 复现工具包](https://github.com/yanbangqing-beep/h3-3090-bench/releases/latest)（4 个工作流 + 11 个脚本 + results.jsonl），仓库 README 现在有[中文入口](https://github.com/yanbangqing-beep/h3-3090-bench/blob/master/README.zh.md)。
+
 | 在做的事 | 是什么 |
 |---|---|
 | **[h3-3090-bench](https://github.com/yanbangqing-beep/h3-3090-bench)** | MiniMax H3 在单卡 RTX 3090 上的耗时与显存峰值：冷/热缓存分开报，失败案例和缓存陷阱也一起写 |
